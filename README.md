@@ -16,6 +16,7 @@ Each project's README has a short **"How to view it"** section at the top.
 
 | Project | What it is | Tech |
 |---|---|---|
+| [Amazon Sales Dashboard](https://github.com/w3d8/Amazon-Sales-Dashboard) | Interactive Power BI dashboard analyzing 100K orders: revenue, discounts, returns, brands and customers | Power BI, DAX, Power Query |
 | [THAKAA ذكاء](https://github.com/w3d8/THAKAA) | AI study companion: tutor chat, summaries, quizzes and study plans, Arabic and English | JavaScript, Gemini API, Cloudflare Workers |
 | [Wholesale Customer Intelligence DSS](https://github.com/w3d8/Wholesale-Customer-Intelligence-Decision-Support-System-) | Decision support system that ranks wholesale customers and recommends which to visit | Python, pandas, Jupyter |
 | [Employee Attendance System](https://github.com/w3d8/Employee-Management-and-Attendance-Tracking-System) | Employee and attendance database with roles, a restricted view, procedures and triggers | Oracle SQL, PL/SQL |
