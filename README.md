@@ -7,16 +7,13 @@
 
 </div>
 
-## 💫 About me
-- 📊 I'm interested in **data analytics**, **business intelligence** and **business analysis**
-- 💡 I enjoy turning data into dashboards, insights and decisions
-- 🛠 I build practical systems: web apps, databases and dashboards
-- 🤝 Open to training and job opportunities
+## About me
+I'm interested in data analytics, business intelligence and business analysis. I enjoy turning data into clear dashboards and insights that support better decisions, and I build practical systems such as web applications, databases and Power BI dashboards. I'm open to training and job opportunities.
 
-### 🧰 My skills
+### Skills
 ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![SQL](https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🚀 Featured projects
+## Featured projects
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -52,13 +49,13 @@
 
 <p align="center"><a href="https://github.com/w3d8?tab=repositories">See all my projects →</a></p>
 
-## 📊 GitHub stats
+## GitHub stats
 <div align="center">
 <img height="165" src="https://github-readme-stats.shion.dev/api?username=w3d8&theme=radical&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats">
 <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=w3d8&theme=radical&hide_border=true&layout=compact" alt="Top languages">
 </div>
 
-## ✍️ Random dev quote
+## Random dev quote
 <div align="center">
 
 ![Random dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
