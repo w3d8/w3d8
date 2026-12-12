@@ -10,6 +10,10 @@ I’m an Information Systems student at Princess Nourah bint Abdulrahman Univers
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Oracle](https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 # 🚀 Featured Projects:
 
+▶ **Try online, no install:** [THAKAA](https://w3d8.github.io/THAKAA/) · [Pharmacy](https://w3d8.github.io/Pharmacy-prototype/) · [Wholesale DSS in Colab](https://colab.research.google.com/github/w3d8/Wholesale-Customer-Intelligence-Decision-Support-System-/blob/main/Wholesale_Customer_Intelligence_DSS_Final.ipynb)
+
+Each project's README has a short **"How to view it"** section at the top.
+
 | Project | What it is | Tech |
 |---|---|---|
 | [THAKAA ذكاء](https://github.com/w3d8/THAKAA) | AI study companion: tutor chat, summaries, quizzes and study plans, Arabic and English | JavaScript, Gemini API, Cloudflare Workers |
