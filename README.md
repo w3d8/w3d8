@@ -45,12 +45,6 @@ I'm interested in data analytics, business intelligence and business analysis. I
 <br><b>THAKAA ذكاء</b> · AI study companion in Arabic and English<br><a href="https://github.com/w3d8/THAKAA">Code</a> · <a href="https://w3d8.github.io/THAKAA/">Live demo</a>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/w3d8/Toy-World"><img src="assets/toyworld.png" alt="Toy World" width="100%"></a>
-<br><b>Toy World</b> · Toy store with cart, checkout and dark mode<br><a href="https://github.com/w3d8/Toy-World">Code</a> · <a href="https://w3d8.github.io/Toy-World/">Live demo</a>
-</td>
-</tr>
 </table>
 
 <p align="center"><a href="https://github.com/w3d8?tab=repositories">See all my projects →</a></p>
