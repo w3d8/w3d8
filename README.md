@@ -17,31 +17,31 @@ I'm interested in data analytics, business intelligence and business analysis. I
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/w3d8/Amazon-Sales-Dashboard"><img src="assets/amazon.png" alt="Amazon Sales Dashboard" width="100%"></a>
+<a href="https://github.com/w3d8/Amazon-Sales-Dashboard"><img src="assets/v2/amazon.png" alt="Amazon Sales Dashboard" width="100%"></a>
 <br><b>Amazon Sales Dashboard</b> · Power BI analysis of 100K orders<br><a href="https://github.com/w3d8/Amazon-Sales-Dashboard">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/w3d8/Wholesale-Customer-Intelligence-Decision-Support-System-"><img src="assets/wholesale.png" alt="Wholesale Customer DSS" width="100%"></a>
+<a href="https://github.com/w3d8/Wholesale-Customer-Intelligence-Decision-Support-System-"><img src="assets/v2/wholesale.png" alt="Wholesale Customer DSS" width="100%"></a>
 <br><b>Wholesale Customer DSS</b> · Python decision support for sales visits<br><a href="https://github.com/w3d8/Wholesale-Customer-Intelligence-Decision-Support-System-">Code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/w3d8/Stroke-Risk-Prediction"><img src="assets/stroke.png" alt="Stroke Risk Prediction" width="100%"></a>
+<a href="https://github.com/w3d8/Stroke-Risk-Prediction"><img src="assets/v2/stroke.png" alt="Stroke Risk Prediction" width="100%"></a>
 <br><b>Stroke Risk Prediction</b> · Machine learning on imbalanced clinical data<br><a href="https://github.com/w3d8/Stroke-Risk-Prediction">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/w3d8/pathoura"><img src="assets/pathoura.png" alt="Pathoura" width="100%"></a>
+<a href="https://github.com/w3d8/pathoura"><img src="assets/v2/pathoura.png" alt="Pathoura" width="100%"></a>
 <br><b>Pathoura</b> · Career exploration and job simulations for Saudi students<br><a href="https://github.com/w3d8/pathoura">Code</a> · <a href="https://pathoura.vercel.app">Live demo</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/w3d8/Employee-Management-and-Attendance-Tracking-System"><img src="assets/attendance.png" alt="Attendance System" width="100%"></a>
+<a href="https://github.com/w3d8/Employee-Management-and-Attendance-Tracking-System"><img src="assets/v2/attendance.png" alt="Attendance System" width="100%"></a>
 <br><b>Attendance System</b> · Oracle SQL database with roles and triggers<br><a href="https://github.com/w3d8/Employee-Management-and-Attendance-Tracking-System">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/w3d8/THAKAA"><img src="assets/thakaa.png" alt="THAKAA ذكاء" width="100%"></a>
+<a href="https://github.com/w3d8/THAKAA"><img src="assets/v2/thakaa.png" alt="THAKAA ذكاء" width="100%"></a>
 <br><b>THAKAA ذكاء</b> · AI study companion in Arabic and English<br><a href="https://github.com/w3d8/THAKAA">Code</a> · <a href="https://w3d8.github.io/THAKAA/">Live demo</a>
 </td>
 </tr>
